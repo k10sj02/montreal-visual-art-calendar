@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T03:04:15.263768-05:00",
+  "updated": "2026-11-29T16:01:18.211958-05:00",
   "events": {
     "354cc979746b127c1d12999d68d8@montreal-visual-art": {
       "source": "reseau-art-actuel",
@@ -144,58 +144,6 @@
       "status": "CONFIRMED",
       "missing_runs": 0
     },
-    "86c01f88f8bab86b8e8a549de22e@montreal-visual-art": {
-      "source": "reseau-art-actuel",
-      "source_id": "14330-2026-11-28T14:00:00-05:00",
-      "title": "Rencontre: Catherine Beaudette et Evridiki Spiliadis",
-      "start": "2026-11-28T14:00:00-05:00",
-      "end": null,
-      "venue": "Occurrence",
-      "address": "108-5455, ave De Gaspé, Montréal, H2T 3B3",
-      "url": "https://reseauartactuel.org/evenement/catherine-beaudette-et-evridiki-spiliadis/",
-      "description": "Discussion à 17h",
-      "status": "CONFIRMED",
-      "missing_runs": 1
-    },
-    "365e7bcc3af533448e67a6681058@montreal-visual-art": {
-      "source": "cca",
-      "source_id": "the-distance-between-us-and-the-ground-to-take-measure-2026-11-28T13:00:00-05:00",
-      "title": "The Distance Between Us and the Ground: To Take Measure",
-      "start": "2026-11-28T13:00:00-05:00",
-      "end": null,
-      "venue": "Canadian Centre for Architecture",
-      "address": "1920 rue Baile, Montréal, QC H3H 2S6",
-      "url": "https://www.cca.qc.ca/en/events/106428/the-distance-between-us-and-the-ground-to-take-measure",
-      "description": "Workshop",
-      "status": "CONFIRMED",
-      "missing_runs": 1
-    },
-    "7f4fed6da09c9be40cf729f5c358@montreal-visual-art": {
-      "source": "reseau-art-actuel",
-      "source_id": "13494-2026-11-28T10:30:00-05:00",
-      "title": "Atelier: Là où on se tient, la terre se souvient",
-      "start": "2026-11-28T10:30:00-05:00",
-      "end": null,
-      "venue": "Galerie McClure ",
-      "address": "350, avenue Victoria, Montréal, H3Z 2N4",
-      "url": "https://reseauartactuel.org/evenement/la-ou-on-se-tient-la-terre-se-souvient/",
-      "description": "Vernisssage le jeudi 22 octotbre à 18h",
-      "status": "CANCELLED",
-      "missing_runs": 4
-    },
-    "d90faca674e0d7c10c4da8ddfa27@montreal-visual-art": {
-      "source": "reseau-art-actuel",
-      "source_id": "13494-2026-11-28T14:00:00-05:00",
-      "title": "Table ronde: Là où on se tient, la terre se souvient",
-      "start": "2026-11-28T14:00:00-05:00",
-      "end": null,
-      "venue": "Galerie McClure ",
-      "address": "350, avenue Victoria, Montréal, H3Z 2N4",
-      "url": "https://reseauartactuel.org/evenement/la-ou-on-se-tient-la-terre-se-souvient/",
-      "description": "Vernisssage le jeudi 22 octotbre à 18h",
-      "status": "CANCELLED",
-      "missing_runs": 4
-    },
     "59a3e07e8f96d972518b9ee6b48d@montreal-visual-art": {
       "source": "reseau-art-actuel",
       "source_id": "14030-2026-12-12T17:00:00-05:00",
@@ -207,7 +155,7 @@
       "url": "https://reseauartactuel.org/evenement/14030/",
       "description": "Vernissage le jeudi 12 décembre à 17h",
       "status": "CANCELLED",
-      "missing_runs": 39
+      "missing_runs": 40
     }
   }
 }
