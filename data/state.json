@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T16:01:18.211958-05:00",
+  "updated": "2026-11-30T04:12:32.442223-05:00",
   "events": {
     "354cc979746b127c1d12999d68d8@montreal-visual-art": {
       "source": "reseau-art-actuel",
@@ -24,19 +24,6 @@
       "address": "421, rue St-Roch, Montréal, H3N 1K2",
       "url": "https://reseauartactuel.org/evenement/topographie-du-chaos-de-michel-martineau/",
       "description": "Vernissage le mercredi 2 décembre à 17h30",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "95eade50e9683320a51a043959ff@montreal-visual-art": {
-      "source": "cca",
-      "source_id": "the-distance-between-us-and-the-ground-to-hold-the-distance-2026-11-29T14:00:00-05:00",
-      "title": "The Distance Between Us and the Ground: To Hold the Distance",
-      "start": "2026-11-29T14:00:00-05:00",
-      "end": null,
-      "venue": "Canadian Centre for Architecture",
-      "address": "1920 rue Baile, Montréal, QC H3H 2S6",
-      "url": "https://www.cca.qc.ca/en/events/106433/the-distance-between-us-and-the-ground-to-hold-the-distance",
-      "description": "Screening",
       "status": "CONFIRMED",
       "missing_runs": 0
     },
@@ -144,6 +131,19 @@
       "status": "CONFIRMED",
       "missing_runs": 0
     },
+    "95eade50e9683320a51a043959ff@montreal-visual-art": {
+      "source": "cca",
+      "source_id": "the-distance-between-us-and-the-ground-to-hold-the-distance-2026-11-29T14:00:00-05:00",
+      "title": "The Distance Between Us and the Ground: To Hold the Distance",
+      "start": "2026-11-29T14:00:00-05:00",
+      "end": null,
+      "venue": "Canadian Centre for Architecture",
+      "address": "1920 rue Baile, Montréal, QC H3H 2S6",
+      "url": "https://www.cca.qc.ca/en/events/106433/the-distance-between-us-and-the-ground-to-hold-the-distance",
+      "description": "Screening",
+      "status": "CONFIRMED",
+      "missing_runs": 1
+    },
     "59a3e07e8f96d972518b9ee6b48d@montreal-visual-art": {
       "source": "reseau-art-actuel",
       "source_id": "14030-2026-12-12T17:00:00-05:00",
@@ -155,7 +155,7 @@
       "url": "https://reseauartactuel.org/evenement/14030/",
       "description": "Vernissage le jeudi 12 décembre à 17h",
       "status": "CANCELLED",
-      "missing_runs": 40
+      "missing_runs": 41
     }
   }
 }

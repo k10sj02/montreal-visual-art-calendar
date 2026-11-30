@@ -9,7 +9,7 @@ X-WR-TIMEZONE:America/Toronto
 BEGIN:VEVENT
 SUMMARY:The Distance Between Us and the Ground: To Hold the Distance
 DTSTART;TZID=America/Toronto:20261129T140000
-DTSTAMP:20261129T210118Z
+DTSTAMP:20261130T091232Z
 UID:95eade50e9683320a51a043959ff@montreal-visual-art
 CATEGORIES:Visual Art\,Vernissage\,Gallery
 DESCRIPTION:Screening\nOriginal listing: https://www.cca.qc.ca/en/events/1
@@ -24,7 +24,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Vernissage: Topographie du chaos de Michel Martineau
 DTSTART;TZID=America/Toronto:20261202T173000
-DTSTAMP:20261129T210118Z
+DTSTAMP:20261130T091232Z
 UID:354cc979746b127c1d12999d68d8@montreal-visual-art
 CATEGORIES:Visual Art\,Vernissage\,Gallery
 DESCRIPTION:Vernissage le mercredi 2 décembre à 17h30\nOriginal listing:
@@ -40,7 +40,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Zine Launch: The Urban Unknown/CCA Youth Collective
 DTSTART;TZID=America/Toronto:20261203T180000
-DTSTAMP:20261129T210118Z
+DTSTAMP:20261130T091232Z
 UID:a2f8841f60d7d1e0bd8086ff3864@montreal-visual-art
 CATEGORIES:Visual Art\,Vernissage\,Gallery
 DESCRIPTION:Original listing: https://www.cca.qc.ca/en/events/106586/zine-
@@ -55,7 +55,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Love and Longing in the Islamic Paradise Garden
 DTSTART;TZID=America/Toronto:20261204T140000
-DTSTAMP:20261129T210118Z
+DTSTAMP:20261130T091232Z
 UID:344566ffa4688dbb4a38a04fb56c@montreal-visual-art
 CATEGORIES:Visual Art\,Vernissage\,Gallery
 DESCRIPTION:Original listing: https://www.cca.qc.ca/en/events/106520/love-
@@ -70,7 +70,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Architecture Playtime
 DTSTART;TZID=America/Toronto:20261206T110000
-DTSTAMP:20261129T210118Z
+DTSTAMP:20261130T091232Z
 UID:9fef08508dd7d05f9d0e9e2d4bcc@montreal-visual-art
 CATEGORIES:Visual Art\,Vernissage\,Gallery
 DESCRIPTION:Young Public\nOriginal listing: https://www.cca.qc.ca/en/event
@@ -84,7 +84,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Exhibition tours on the first Sunday of the month
 DTSTART;TZID=America/Toronto:20261206T130000
-DTSTAMP:20261129T210118Z
+DTSTAMP:20261130T091232Z
 UID:0716ad5c51deb8c6ca4f5efd7960@montreal-visual-art
 CATEGORIES:Visual Art\,Vernissage\,Gallery
 DESCRIPTION:Guided tour\nOriginal listing: https://www.cca.qc.ca/en/events
@@ -99,7 +99,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Guided Tour and Film Screening for Friends of the CCA
 DTSTART;TZID=America/Toronto:20261208T180000
-DTSTAMP:20261129T210118Z
+DTSTAMP:20261130T091232Z
 UID:1d7432d47273297a5abcd4914a3e@montreal-visual-art
 CATEGORIES:Visual Art\,Vernissage\,Gallery
 DESCRIPTION:Original listing: https://www.cca.qc.ca/en/events/106593/guide
@@ -114,7 +114,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Curatorial Architecture with Kuehn Malvezzi
 DTSTART;TZID=America/Toronto:20261210T180000
-DTSTAMP:20261129T210118Z
+DTSTAMP:20261130T091232Z
 UID:2354570773eccc6421953d8e1018@montreal-visual-art
 CATEGORIES:Visual Art\,Vernissage\,Gallery
 DESCRIPTION:Book launch\nOriginal listing: https://www.cca.qc.ca/en/events
@@ -129,7 +129,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:What Remains
 DTSTART;TZID=America/Toronto:20261211T140000
-DTSTAMP:20261129T210118Z
+DTSTAMP:20261130T091232Z
 UID:f2b34cec25d8b3bd80f5ab1c65cc@montreal-visual-art
 CATEGORIES:Visual Art\,Vernissage\,Gallery
 DESCRIPTION:Original listing: https://www.cca.qc.ca/en/events/106613/what-
@@ -143,7 +143,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Vernissage: Achète de l’art
 DTSTART;TZID=America/Toronto:20261212T170000
-DTSTAMP:20261129T210118Z
+DTSTAMP:20261130T091232Z
 UID:59a3e07e8f96d972518b9ee6b48d@montreal-visual-art
 CATEGORIES:Visual Art\,Vernissage\,Gallery
 DESCRIPTION:Vernissage le jeudi 12 décembre à 17h\nOriginal listing: htt
@@ -158,7 +158,7 @@ BEGIN:VEVENT
 SUMMARY:How Does Solidarity Take Shape? Suha Hasan and Gabriela Aquije in 
  Conversation
 DTSTART;TZID=America/Toronto:20261216T110000
-DTSTAMP:20261129T210118Z
+DTSTAMP:20261130T091232Z
 UID:427516f0d93e12d9d7517ea40ef1@montreal-visual-art
 CATEGORIES:Visual Art\,Vernissage\,Gallery
 DESCRIPTION:Talk\nOriginal listing: https://www.cca.qc.ca/en/events/106604
@@ -174,7 +174,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Visite: Topographie du chaos de Michel Martineau
 DTSTART;TZID=America/Toronto:20270116T133000
-DTSTAMP:20261129T210118Z
+DTSTAMP:20261130T091232Z
 UID:3fc137f9480d3c79d5dcc911bc26@montreal-visual-art
 CATEGORIES:Visual Art\,Vernissage\,Gallery
 DESCRIPTION:Vernissage le mercredi 2 décembre à 17h30\nOriginal listing:
