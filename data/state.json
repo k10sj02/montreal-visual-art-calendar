@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T22:20:38.021490-05:00",
+  "updated": "2026-12-01T22:45:30.769705-05:00",
   "events": {
     "354cc979746b127c1d12999d68d8@montreal-visual-art": {
       "source": "reseau-art-actuel",
@@ -49,7 +49,7 @@
       "venue": "Canadian Centre for Architecture",
       "address": "1920 rue Baile, Montréal, QC H3H 2S6",
       "url": "https://www.cca.qc.ca/en/events/106520/love-and-longing-in-the-islamic-paradise-garden",
-      "description": "",
+      "description": "Presentation",
       "status": "CONFIRMED",
       "missing_runs": 0
     },
@@ -114,7 +114,7 @@
       "venue": "Canadian Centre for Architecture",
       "address": "1920 rue Baile, Montréal, QC H3H 2S6",
       "url": "https://www.cca.qc.ca/en/events/106613/what-remains",
-      "description": "",
+      "description": "Presentation",
       "status": "CONFIRMED",
       "missing_runs": 0
     },
@@ -131,6 +131,19 @@
       "status": "CONFIRMED",
       "missing_runs": 0
     },
+    "5fbfbef5d97faa16c38f6bdaa146@montreal-visual-art": {
+      "source": "cca",
+      "source_id": "giovanna-borasi-in-conversation-at-the-terence-riley-curators-summit-2026-12-04T15:45:00-05:00",
+      "title": "Giovanna Borasi in conversation at the Terence Riley Curator’s Summit",
+      "start": "2026-12-04T15:45:00-05:00",
+      "end": null,
+      "venue": "Canadian Centre for Architecture",
+      "address": "1920 rue Baile, Montréal, QC H3H 2S6",
+      "url": "https://www.cca.qc.ca/en/events/106674/giovanna-borasi-in-conversation-at-the-terence-riley-curators-summit",
+      "description": "Talk",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
     "59a3e07e8f96d972518b9ee6b48d@montreal-visual-art": {
       "source": "reseau-art-actuel",
       "source_id": "14030-2026-12-12T17:00:00-05:00",
@@ -142,7 +155,7 @@
       "url": "https://reseauartactuel.org/evenement/14030/",
       "description": "Vernissage le jeudi 12 décembre à 17h",
       "status": "CANCELLED",
-      "missing_runs": 42
+      "missing_runs": 43
     }
   }
 }
