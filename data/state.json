@@ -1,6 +1,19 @@
 {
-  "updated": "2026-12-04T03:12:34.797860-05:00",
+  "updated": "2026-12-04T16:16:26.715473-05:00",
   "events": {
+    "8e8c5e715e082c748100ed6e3591@montreal-visual-art": {
+      "source": "reseau-art-actuel",
+      "source_id": "14604-2026-12-10T18:00:00-05:00",
+      "title": "Vernissage: Teenage Dirtbag — Maddie Alexander",
+      "start": "2026-12-10T18:00:00-05:00",
+      "end": null,
+      "venue": "La Centrale galerie Powerhous",
+      "address": "4296, boul. Saint-Laurent, Montréal, H2W 1Z3",
+      "url": "https://reseauartactuel.org/evenement/teenage-dirtbag-maddie-alexander/",
+      "description": "Vernissage le jeudi 10 décembre à 18h",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
     "3fc137f9480d3c79d5dcc911bc26@montreal-visual-art": {
       "source": "reseau-art-actuel",
       "source_id": "14424-2027-01-16T13:30:00-05:00",
@@ -141,8 +154,8 @@
       "address": "1920 rue Baile, Montréal, QC H3H 2S6",
       "url": "https://www.cca.qc.ca/en/events/106586/zine-launch-the-urban-unknowncca-youth-collective",
       "description": "",
-      "status": "CONFIRMED",
-      "missing_runs": 1
+      "status": "CANCELLED",
+      "missing_runs": 2
     },
     "59a3e07e8f96d972518b9ee6b48d@montreal-visual-art": {
       "source": "reseau-art-actuel",
@@ -155,7 +168,7 @@
       "url": "https://reseauartactuel.org/evenement/14030/",
       "description": "Vernissage le jeudi 12 décembre à 17h",
       "status": "CANCELLED",
-      "missing_runs": 45
+      "missing_runs": 46
     }
   }
 }

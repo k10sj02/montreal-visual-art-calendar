@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-04T03:12:34.797860-05:00",
+  "generated": "2026-12-04T16:16:26.715473-05:00",
   "count": 11,
-  "cancelled": 1,
+  "cancelled": 2,
   "sources": {
-    "reseau-art-actuel": 1,
+    "reseau-art-actuel": 2,
     "cca": 9
   },
   "errors": {
