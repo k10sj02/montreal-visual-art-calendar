@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T03:36:22.258401-05:00",
+  "updated": "2026-12-05T16:00:15.089460-05:00",
   "events": {
     "8e8c5e715e082c748100ed6e3591@montreal-visual-art": {
       "source": "reseau-art-actuel",
@@ -118,32 +118,6 @@
       "status": "CONFIRMED",
       "missing_runs": 0
     },
-    "344566ffa4688dbb4a38a04fb56c@montreal-visual-art": {
-      "source": "cca",
-      "source_id": "love-and-longing-in-the-islamic-paradise-garden-2026-12-04T14:00:00-05:00",
-      "title": "Love and Longing in the Islamic Paradise Garden",
-      "start": "2026-12-04T14:00:00-05:00",
-      "end": null,
-      "venue": "Canadian Centre for Architecture",
-      "address": "1920 rue Baile, Montréal, QC H3H 2S6",
-      "url": "https://www.cca.qc.ca/en/events/106520/love-and-longing-in-the-islamic-paradise-garden",
-      "description": "Presentation",
-      "status": "CONFIRMED",
-      "missing_runs": 1
-    },
-    "5fbfbef5d97faa16c38f6bdaa146@montreal-visual-art": {
-      "source": "cca",
-      "source_id": "giovanna-borasi-in-conversation-at-the-terence-riley-curators-summit-2026-12-04T15:45:00-05:00",
-      "title": "Giovanna Borasi in conversation at the Terence Riley Curator’s Summit",
-      "start": "2026-12-04T15:45:00-05:00",
-      "end": null,
-      "venue": "Canadian Centre for Architecture",
-      "address": "1920 rue Baile, Montréal, QC H3H 2S6",
-      "url": "https://www.cca.qc.ca/en/events/106674/giovanna-borasi-in-conversation-at-the-terence-riley-curators-summit",
-      "description": "Talk",
-      "status": "CONFIRMED",
-      "missing_runs": 1
-    },
     "59a3e07e8f96d972518b9ee6b48d@montreal-visual-art": {
       "source": "reseau-art-actuel",
       "source_id": "14030-2026-12-12T17:00:00-05:00",
@@ -155,7 +129,7 @@
       "url": "https://reseauartactuel.org/evenement/14030/",
       "description": "Vernissage le jeudi 12 décembre à 17h",
       "status": "CANCELLED",
-      "missing_runs": 47
+      "missing_runs": 48
     }
   }
 }
