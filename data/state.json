@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-07T21:41:09.234631-05:00",
+  "updated": "2026-12-08T14:10:49.124118-05:00",
   "events": {
     "63d59a42d146169a6cedac01535c@montreal-visual-art": {
       "source": "reseau-art-actuel",
       "source_id": "14635-2026-12-10T18:00:00-05:00",
-      "title": "Vernissage: Des roses pour l’arcade des rêves fr Yasmeen Dajani et José Mendizabal",
+      "title": "Vernissage: Des roses pour l’arcade des rêves de Yasmeen Dajani et José Mendizabal",
       "start": "2026-12-10T18:00:00-05:00",
       "end": null,
       "venue": "Galerie McClure",
@@ -20,7 +20,7 @@
       "title": "Vernissage: Teenage Dirtbag — Maddie Alexander",
       "start": "2026-12-10T18:00:00-05:00",
       "end": null,
-      "venue": "La Centrale galerie Powerhous",
+      "venue": "La Centrale galerie Powerhouse",
       "address": "4296, boul. Saint-Laurent, Montréal, H2W 1Z3",
       "url": "https://reseauartactuel.org/evenement/teenage-dirtbag-maddie-alexander/",
       "description": "Vernissage le jeudi 10 décembre à 18h",
@@ -155,7 +155,7 @@
       "url": "https://reseauartactuel.org/evenement/14030/",
       "description": "Vernissage le jeudi 12 décembre à 17h",
       "status": "CANCELLED",
-      "missing_runs": 52
+      "missing_runs": 53
     }
   }
 }
