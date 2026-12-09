@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T14:10:49.124118-05:00",
+  "updated": "2026-12-09T07:08:15.841505-05:00",
   "events": {
     "63d59a42d146169a6cedac01535c@montreal-visual-art": {
       "source": "reseau-art-actuel",
@@ -37,19 +37,6 @@
       "address": "421, rue St-Roch, Montréal, H3N 1K2",
       "url": "https://reseauartactuel.org/evenement/topographie-du-chaos-de-michel-martineau/",
       "description": "Vernissage le mercredi 2 décembre à 17h30",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "1d7432d47273297a5abcd4914a3e@montreal-visual-art": {
-      "source": "cca",
-      "source_id": "guided-tour-and-film-screening-for-friends-of-the-cca-2026-12-08T18:00:00-05:00",
-      "title": "Guided Tour and Film Screening for Friends of the CCA",
-      "start": "2026-12-08T18:00:00-05:00",
-      "end": null,
-      "venue": "Canadian Centre for Architecture",
-      "address": "1920 rue Baile, Montréal, QC H3H 2S6",
-      "url": "https://www.cca.qc.ca/en/events/106593/guided-tour-and-film-screening-for-friends-of-the-cca",
-      "description": "",
       "status": "CONFIRMED",
       "missing_runs": 0
     },
@@ -144,6 +131,19 @@
       "status": "CONFIRMED",
       "missing_runs": 0
     },
+    "1d7432d47273297a5abcd4914a3e@montreal-visual-art": {
+      "source": "cca",
+      "source_id": "guided-tour-and-film-screening-for-friends-of-the-cca-2026-12-08T18:00:00-05:00",
+      "title": "Guided Tour and Film Screening for Friends of the CCA",
+      "start": "2026-12-08T18:00:00-05:00",
+      "end": null,
+      "venue": "Canadian Centre for Architecture",
+      "address": "1920 rue Baile, Montréal, QC H3H 2S6",
+      "url": "https://www.cca.qc.ca/en/events/106593/guided-tour-and-film-screening-for-friends-of-the-cca",
+      "description": "",
+      "status": "CONFIRMED",
+      "missing_runs": 1
+    },
     "59a3e07e8f96d972518b9ee6b48d@montreal-visual-art": {
       "source": "reseau-art-actuel",
       "source_id": "14030-2026-12-12T17:00:00-05:00",
@@ -155,7 +155,7 @@
       "url": "https://reseauartactuel.org/evenement/14030/",
       "description": "Vernissage le jeudi 12 décembre à 17h",
       "status": "CANCELLED",
-      "missing_runs": 53
+      "missing_runs": 54
     }
   }
 }
