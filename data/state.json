@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T22:48:27.441414-05:00",
+  "updated": "2026-12-10T18:39:15.944920-05:00",
   "events": {
     "63d59a42d146169a6cedac01535c@montreal-visual-art": {
       "source": "reseau-art-actuel",
@@ -142,7 +142,7 @@
       "url": "https://reseauartactuel.org/evenement/14030/",
       "description": "Vernissage le jeudi 12 décembre à 17h",
       "status": "CANCELLED",
-      "missing_runs": 55
+      "missing_runs": 56
     }
   }
 }
