@@ -1,32 +1,6 @@
 {
-  "updated": "2026-12-10T18:39:15.944920-05:00",
+  "updated": "2026-12-11T10:55:16.765001-05:00",
   "events": {
-    "63d59a42d146169a6cedac01535c@montreal-visual-art": {
-      "source": "reseau-art-actuel",
-      "source_id": "14635-2026-12-10T18:00:00-05:00",
-      "title": "Vernissage: Des roses pour l’arcade des rêves de Yasmeen Dajani et José Mendizabal",
-      "start": "2026-12-10T18:00:00-05:00",
-      "end": null,
-      "venue": "Galerie McClure",
-      "address": "350, avenue Victoria, Montréal, H3Z 2N4",
-      "url": "https://reseauartactuel.org/evenement/yasmeen-dajani-jose-mendizabal-des-roses-pour-larcade-des-reves/",
-      "description": "Vernissage le jeudi 10 décembre à 18h",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "8e8c5e715e082c748100ed6e3591@montreal-visual-art": {
-      "source": "reseau-art-actuel",
-      "source_id": "14604-2026-12-10T18:00:00-05:00",
-      "title": "Vernissage: Teenage Dirtbag — Maddie Alexander",
-      "start": "2026-12-10T18:00:00-05:00",
-      "end": null,
-      "venue": "La Centrale galerie Powerhouse",
-      "address": "4296, boul. Saint-Laurent, Montréal, H2W 1Z3",
-      "url": "https://reseauartactuel.org/evenement/teenage-dirtbag-maddie-alexander/",
-      "description": "Vernissage le jeudi 10 décembre à 18h",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
     "3fc137f9480d3c79d5dcc911bc26@montreal-visual-art": {
       "source": "reseau-art-actuel",
       "source_id": "14424-2027-01-16T13:30:00-05:00",
@@ -37,19 +11,6 @@
       "address": "421, rue St-Roch, Montréal, H3N 1K2",
       "url": "https://reseauartactuel.org/evenement/topographie-du-chaos-de-michel-martineau/",
       "description": "Vernissage le mercredi 2 décembre à 17h30",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "2354570773eccc6421953d8e1018@montreal-visual-art": {
-      "source": "cca",
-      "source_id": "curatorial-architecture-with-kuehn-malvezzi-2026-12-10T18:00:00-05:00",
-      "title": "Curatorial Architecture with Kuehn Malvezzi",
-      "start": "2026-12-10T18:00:00-05:00",
-      "end": null,
-      "venue": "Canadian Centre for Architecture",
-      "address": "1920 rue Baile, Montréal, QC H3H 2S6",
-      "url": "https://www.cca.qc.ca/en/events/106527/curatorial-architecture-with-kuehn-malvezzi",
-      "description": "Book launch",
       "status": "CONFIRMED",
       "missing_runs": 0
     },
@@ -131,6 +92,58 @@
       "status": "CONFIRMED",
       "missing_runs": 0
     },
+    "6e18003fbfd23b815bfccacaa356@montreal-visual-art": {
+      "source": "cca",
+      "source_id": "vacancy-in-situ-2027-01-08T18:00:00-05:00",
+      "title": "Vacancy In Situ",
+      "start": "2027-01-08T18:00:00-05:00",
+      "end": null,
+      "venue": "Canadian Centre for Architecture",
+      "address": "1920 rue Baile, Montréal, QC H3H 2S6",
+      "url": "https://www.cca.qc.ca/en/events/106767/vacancy-in-situ",
+      "description": "Talk",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "63d59a42d146169a6cedac01535c@montreal-visual-art": {
+      "source": "reseau-art-actuel",
+      "source_id": "14635-2026-12-10T18:00:00-05:00",
+      "title": "Vernissage: Des roses pour l’arcade des rêves de Yasmeen Dajani et José Mendizabal",
+      "start": "2026-12-10T18:00:00-05:00",
+      "end": null,
+      "venue": "Galerie McClure",
+      "address": "350, avenue Victoria, Montréal, H3Z 2N4",
+      "url": "https://reseauartactuel.org/evenement/yasmeen-dajani-jose-mendizabal-des-roses-pour-larcade-des-reves/",
+      "description": "Vernissage le jeudi 10 décembre à 18h",
+      "status": "CONFIRMED",
+      "missing_runs": 1
+    },
+    "8e8c5e715e082c748100ed6e3591@montreal-visual-art": {
+      "source": "reseau-art-actuel",
+      "source_id": "14604-2026-12-10T18:00:00-05:00",
+      "title": "Vernissage: Teenage Dirtbag — Maddie Alexander",
+      "start": "2026-12-10T18:00:00-05:00",
+      "end": null,
+      "venue": "La Centrale galerie Powerhouse",
+      "address": "4296, boul. Saint-Laurent, Montréal, H2W 1Z3",
+      "url": "https://reseauartactuel.org/evenement/teenage-dirtbag-maddie-alexander/",
+      "description": "Vernissage le jeudi 10 décembre à 18h",
+      "status": "CONFIRMED",
+      "missing_runs": 1
+    },
+    "2354570773eccc6421953d8e1018@montreal-visual-art": {
+      "source": "cca",
+      "source_id": "curatorial-architecture-with-kuehn-malvezzi-2026-12-10T18:00:00-05:00",
+      "title": "Curatorial Architecture with Kuehn Malvezzi",
+      "start": "2026-12-10T18:00:00-05:00",
+      "end": null,
+      "venue": "Canadian Centre for Architecture",
+      "address": "1920 rue Baile, Montréal, QC H3H 2S6",
+      "url": "https://www.cca.qc.ca/en/events/106527/curatorial-architecture-with-kuehn-malvezzi",
+      "description": "Book launch",
+      "status": "CONFIRMED",
+      "missing_runs": 1
+    },
     "59a3e07e8f96d972518b9ee6b48d@montreal-visual-art": {
       "source": "reseau-art-actuel",
       "source_id": "14030-2026-12-12T17:00:00-05:00",
@@ -142,7 +155,7 @@
       "url": "https://reseauartactuel.org/evenement/14030/",
       "description": "Vernissage le jeudi 12 décembre à 17h",
       "status": "CANCELLED",
-      "missing_runs": 56
+      "missing_runs": 57
     }
   }
 }
