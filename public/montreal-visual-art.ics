@@ -7,55 +7,9 @@ X-WR-CALNAME:Montréal Visual Art & Vernissages
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-WR-TIMEZONE:America/Toronto
 BEGIN:VEVENT
-SUMMARY:Curatorial Architecture with Kuehn Malvezzi
-DTSTART;TZID=America/Toronto:20261210T180000
-DTSTAMP:20261211T155516Z
-UID:2354570773eccc6421953d8e1018@montreal-visual-art
-CATEGORIES:Visual Art\,Vernissage\,Gallery
-DESCRIPTION:Book launch\nOriginal listing: https://www.cca.qc.ca/en/events
- /106527/curatorial-architecture-with-kuehn-malvezzi
-LOCATION:Canadian Centre for Architecture\, 1920 rue Baile\, Montréal\, Q
- C H3H 2S6
-STATUS:CONFIRMED
-URL:https://www.cca.qc.ca/en/events/106527/curatorial-architecture-with-ku
- ehn-malvezzi
-X-MONTREAL-VISUAL-ART-SOURCE:cca
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Vernissage: Des roses pour l’arcade des rêves de Yasmeen Dajani
-  et José Mendizabal
-DTSTART;TZID=America/Toronto:20261210T180000
-DTSTAMP:20261211T155516Z
-UID:63d59a42d146169a6cedac01535c@montreal-visual-art
-CATEGORIES:Visual Art\,Vernissage\,Gallery
-DESCRIPTION:Vernissage le jeudi 10 décembre à 18h\nOriginal listing: htt
- ps://reseauartactuel.org/evenement/yasmeen-dajani-jose-mendizabal-des-rose
- s-pour-larcade-des-reves/
-LOCATION:Galerie McClure\, 350\, avenue Victoria\, Montréal\, H3Z 2N4
-STATUS:CONFIRMED
-URL:https://reseauartactuel.org/evenement/yasmeen-dajani-jose-mendizabal-d
- es-roses-pour-larcade-des-reves/
-X-MONTREAL-VISUAL-ART-SOURCE:reseau-art-actuel
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Vernissage: Teenage Dirtbag — Maddie Alexander
-DTSTART;TZID=America/Toronto:20261210T180000
-DTSTAMP:20261211T155516Z
-UID:8e8c5e715e082c748100ed6e3591@montreal-visual-art
-CATEGORIES:Visual Art\,Vernissage\,Gallery
-DESCRIPTION:Vernissage le jeudi 10 décembre à 18h\nOriginal listing: htt
- ps://reseauartactuel.org/evenement/teenage-dirtbag-maddie-alexander/
-LOCATION:La Centrale galerie Powerhouse\, 4296\, boul. Saint-Laurent\, Mon
- tréal\, H2W 1Z3
-STATUS:CONFIRMED
-URL:https://reseauartactuel.org/evenement/teenage-dirtbag-maddie-alexander
- /
-X-MONTREAL-VISUAL-ART-SOURCE:reseau-art-actuel
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:What Remains
 DTSTART;TZID=America/Toronto:20261211T140000
-DTSTAMP:20261211T155516Z
+DTSTAMP:20261212T095828Z
 UID:f2b34cec25d8b3bd80f5ab1c65cc@montreal-visual-art
 CATEGORIES:Visual Art\,Vernissage\,Gallery
 DESCRIPTION:Presentation\nOriginal listing: https://www.cca.qc.ca/en/event
@@ -69,7 +23,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Vernissage: Achète de l’art
 DTSTART;TZID=America/Toronto:20261212T170000
-DTSTAMP:20261211T155516Z
+DTSTAMP:20261212T095828Z
 UID:59a3e07e8f96d972518b9ee6b48d@montreal-visual-art
 CATEGORIES:Visual Art\,Vernissage\,Gallery
 DESCRIPTION:Vernissage le jeudi 12 décembre à 17h\nOriginal listing: htt
@@ -83,7 +37,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Group Portrait in Miton-Parc
 DTSTART;TZID=America/Toronto:20261213T130000
-DTSTAMP:20261211T155516Z
+DTSTAMP:20261212T095828Z
 UID:528647b0ac4e2d89c21cec4f7acb@montreal-visual-art
 CATEGORIES:Visual Art\,Vernissage\,Gallery
 DESCRIPTION:Original listing: https://www.cca.qc.ca/en/events/106749/group
@@ -95,10 +49,25 @@ URL:https://www.cca.qc.ca/en/events/106749/group-portrait-in-miton-parc
 X-MONTREAL-VISUAL-ART-SOURCE:cca
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Giovanna Borasi In Conversation at RWTH Aachen
+DTSTART;TZID=America/Toronto:20261214T193000
+DTSTAMP:20261212T095828Z
+UID:fe34e4571d5bb0990b7bc4f0c8eb@montreal-visual-art
+CATEGORIES:Visual Art\,Vernissage\,Gallery
+DESCRIPTION:Talk\nOriginal listing: https://www.cca.qc.ca/en/events/106774
+ /giovanna-borasi-in-conversation-at-rwth-aachen
+LOCATION:Canadian Centre for Architecture\, 1920 rue Baile\, Montréal\, Q
+ C H3H 2S6
+STATUS:CONFIRMED
+URL:https://www.cca.qc.ca/en/events/106774/giovanna-borasi-in-conversation
+ -at-rwth-aachen
+X-MONTREAL-VISUAL-ART-SOURCE:cca
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:How Does Solidarity Take Shape? Suha Hasan and Gabriela Aquije in 
  Conversation
 DTSTART;TZID=America/Toronto:20261216T110000
-DTSTAMP:20261211T155516Z
+DTSTAMP:20261212T095828Z
 UID:427516f0d93e12d9d7517ea40ef1@montreal-visual-art
 CATEGORIES:Visual Art\,Vernissage\,Gallery
 DESCRIPTION:Talk\nOriginal listing: https://www.cca.qc.ca/en/events/106604
@@ -114,7 +83,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Inflatables 101 with Studio Rat
 DTSTART;TZID=America/Toronto:20261219T140000
-DTSTAMP:20261211T155516Z
+DTSTAMP:20261212T095828Z
 UID:a9827abadcff46e99dc1e584bbe6@montreal-visual-art
 CATEGORIES:Visual Art\,Vernissage\,Gallery
 DESCRIPTION:Workshop\nOriginal listing: https://www.cca.qc.ca/en/events/10
@@ -128,7 +97,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Architecture Playtime
 DTSTART;TZID=America/Toronto:20270103T110000
-DTSTAMP:20261211T155516Z
+DTSTAMP:20261212T095828Z
 UID:2e08d3f2676acebe551491f87d49@montreal-visual-art
 CATEGORIES:Visual Art\,Vernissage\,Gallery
 DESCRIPTION:Young Public\nOriginal listing: https://www.cca.qc.ca/en/event
@@ -142,7 +111,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Exhibition tours on the first Sunday of the month
 DTSTART;TZID=America/Toronto:20270103T130000
-DTSTAMP:20261211T155516Z
+DTSTAMP:20261212T095828Z
 UID:0fa9f3987311d201fd1caa125d0c@montreal-visual-art
 CATEGORIES:Visual Art\,Vernissage\,Gallery
 DESCRIPTION:Guided tour\nOriginal listing: https://www.cca.qc.ca/en/events
@@ -157,7 +126,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Vacancy In Situ
 DTSTART;TZID=America/Toronto:20270108T180000
-DTSTAMP:20261211T155516Z
+DTSTAMP:20261212T095828Z
 UID:6e18003fbfd23b815bfccacaa356@montreal-visual-art
 CATEGORIES:Visual Art\,Vernissage\,Gallery
 DESCRIPTION:Talk\nOriginal listing: https://www.cca.qc.ca/en/events/106767
@@ -171,7 +140,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Visite: Topographie du chaos de Michel Martineau
 DTSTART;TZID=America/Toronto:20270116T133000
-DTSTAMP:20261211T155516Z
+DTSTAMP:20261212T095828Z
 UID:3fc137f9480d3c79d5dcc911bc26@montreal-visual-art
 CATEGORIES:Visual Art\,Vernissage\,Gallery
 DESCRIPTION:Vernissage le mercredi 2 décembre à 17h30\nOriginal listing:
