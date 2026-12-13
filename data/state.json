@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T23:57:44.513742-05:00",
+  "updated": "2026-12-13T17:24:04.611647-05:00",
   "events": {
     "3fc137f9480d3c79d5dcc911bc26@montreal-visual-art": {
       "source": "reseau-art-actuel",
@@ -104,19 +104,6 @@
       "description": "Talk",
       "status": "CONFIRMED",
       "missing_runs": 0
-    },
-    "59a3e07e8f96d972518b9ee6b48d@montreal-visual-art": {
-      "source": "reseau-art-actuel",
-      "source_id": "14030-2026-12-12T17:00:00-05:00",
-      "title": "Vernissage: Achète de l’art",
-      "start": "2026-12-12T17:00:00-05:00",
-      "end": null,
-      "venue": "Diagonale",
-      "address": "5455, ave de Gaspé, Espace 110, Montréal, H2T 3B3",
-      "url": "https://reseauartactuel.org/evenement/14030/",
-      "description": "Vernissage le jeudi 12 décembre à 17h",
-      "status": "CANCELLED",
-      "missing_runs": 59
     }
   }
 }
