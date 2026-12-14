@@ -9,7 +9,7 @@ X-WR-TIMEZONE:America/Toronto
 BEGIN:VEVENT
 SUMMARY:Group Portrait in Miton-Parc
 DTSTART;TZID=America/Toronto:20261213T130000
-DTSTAMP:20261213T222404Z
+DTSTAMP:20261214T150004Z
 UID:528647b0ac4e2d89c21cec4f7acb@montreal-visual-art
 CATEGORIES:Visual Art\,Vernissage\,Gallery
 DESCRIPTION:Original listing: https://www.cca.qc.ca/en/events/106749/group
@@ -23,7 +23,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Giovanna Borasi In Conversation at RWTH Aachen
 DTSTART;TZID=America/Toronto:20261214T193000
-DTSTAMP:20261213T222404Z
+DTSTAMP:20261214T150004Z
 UID:fe34e4571d5bb0990b7bc4f0c8eb@montreal-visual-art
 CATEGORIES:Visual Art\,Vernissage\,Gallery
 DESCRIPTION:Talk\nOriginal listing: https://www.cca.qc.ca/en/events/106774
@@ -39,7 +39,7 @@ BEGIN:VEVENT
 SUMMARY:How Does Solidarity Take Shape? Suha Hasan and Gabriela Aquije in 
  Conversation
 DTSTART;TZID=America/Toronto:20261216T110000
-DTSTAMP:20261213T222404Z
+DTSTAMP:20261214T150004Z
 UID:427516f0d93e12d9d7517ea40ef1@montreal-visual-art
 CATEGORIES:Visual Art\,Vernissage\,Gallery
 DESCRIPTION:Talk\nOriginal listing: https://www.cca.qc.ca/en/events/106604
@@ -55,7 +55,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Inflatables 101 with Studio Rat
 DTSTART;TZID=America/Toronto:20261219T140000
-DTSTAMP:20261213T222404Z
+DTSTAMP:20261214T150004Z
 UID:a9827abadcff46e99dc1e584bbe6@montreal-visual-art
 CATEGORIES:Visual Art\,Vernissage\,Gallery
 DESCRIPTION:Workshop\nOriginal listing: https://www.cca.qc.ca/en/events/10
@@ -69,7 +69,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Architecture Playtime
 DTSTART;TZID=America/Toronto:20270103T110000
-DTSTAMP:20261213T222404Z
+DTSTAMP:20261214T150004Z
 UID:2e08d3f2676acebe551491f87d49@montreal-visual-art
 CATEGORIES:Visual Art\,Vernissage\,Gallery
 DESCRIPTION:Young Public\nOriginal listing: https://www.cca.qc.ca/en/event
@@ -83,7 +83,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Exhibition tours on the first Sunday of the month
 DTSTART;TZID=America/Toronto:20270103T130000
-DTSTAMP:20261213T222404Z
+DTSTAMP:20261214T150004Z
 UID:0fa9f3987311d201fd1caa125d0c@montreal-visual-art
 CATEGORIES:Visual Art\,Vernissage\,Gallery
 DESCRIPTION:Guided tour\nOriginal listing: https://www.cca.qc.ca/en/events
@@ -98,7 +98,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Vacancy In Situ
 DTSTART;TZID=America/Toronto:20270108T180000
-DTSTAMP:20261213T222404Z
+DTSTAMP:20261214T150004Z
 UID:6e18003fbfd23b815bfccacaa356@montreal-visual-art
 CATEGORIES:Visual Art\,Vernissage\,Gallery
 DESCRIPTION:Talk\nOriginal listing: https://www.cca.qc.ca/en/events/106767
@@ -112,7 +112,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Visite: Topographie du chaos de Michel Martineau
 DTSTART;TZID=America/Toronto:20270116T133000
-DTSTAMP:20261213T222404Z
+DTSTAMP:20261214T150004Z
 UID:3fc137f9480d3c79d5dcc911bc26@montreal-visual-art
 CATEGORIES:Visual Art\,Vernissage\,Gallery
 DESCRIPTION:Vernissage le mercredi 2 décembre à 17h30\nOriginal listing:

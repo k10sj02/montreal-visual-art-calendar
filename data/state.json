@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T17:24:04.611647-05:00",
+  "updated": "2026-12-14T10:00:04.250430-05:00",
   "events": {
     "3fc137f9480d3c79d5dcc911bc26@montreal-visual-art": {
       "source": "reseau-art-actuel",
@@ -11,19 +11,6 @@
       "address": "421, rue St-Roch, Montréal, H3N 1K2",
       "url": "https://reseauartactuel.org/evenement/topographie-du-chaos-de-michel-martineau/",
       "description": "Vernissage le mercredi 2 décembre à 17h30",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
-    "528647b0ac4e2d89c21cec4f7acb@montreal-visual-art": {
-      "source": "cca",
-      "source_id": "group-portrait-in-miton-parc-2026-12-13T13:00:00-05:00",
-      "title": "Group Portrait in Miton-Parc",
-      "start": "2026-12-13T13:00:00-05:00",
-      "end": null,
-      "venue": "Canadian Centre for Architecture",
-      "address": "1920 rue Baile, Montréal, QC H3H 2S6",
-      "url": "https://www.cca.qc.ca/en/events/106749/group-portrait-in-miton-parc",
-      "description": "",
       "status": "CONFIRMED",
       "missing_runs": 0
     },
@@ -104,6 +91,19 @@
       "description": "Talk",
       "status": "CONFIRMED",
       "missing_runs": 0
+    },
+    "528647b0ac4e2d89c21cec4f7acb@montreal-visual-art": {
+      "source": "cca",
+      "source_id": "group-portrait-in-miton-parc-2026-12-13T13:00:00-05:00",
+      "title": "Group Portrait in Miton-Parc",
+      "start": "2026-12-13T13:00:00-05:00",
+      "end": null,
+      "venue": "Canadian Centre for Architecture",
+      "address": "1920 rue Baile, Montréal, QC H3H 2S6",
+      "url": "https://www.cca.qc.ca/en/events/106749/group-portrait-in-miton-parc",
+      "description": "",
+      "status": "CONFIRMED",
+      "missing_runs": 1
     }
   }
 }
