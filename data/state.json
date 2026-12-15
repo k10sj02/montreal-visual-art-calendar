@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T10:00:04.250430-05:00",
+  "updated": "2026-12-15T09:29:42.330400-05:00",
   "events": {
     "3fc137f9480d3c79d5dcc911bc26@montreal-visual-art": {
       "source": "reseau-art-actuel",
@@ -66,19 +66,6 @@
       "status": "CONFIRMED",
       "missing_runs": 0
     },
-    "fe34e4571d5bb0990b7bc4f0c8eb@montreal-visual-art": {
-      "source": "cca",
-      "source_id": "giovanna-borasi-in-conversation-at-rwth-aachen-2026-12-14T19:30:00-05:00",
-      "title": "Giovanna Borasi In Conversation at RWTH Aachen",
-      "start": "2026-12-14T19:30:00-05:00",
-      "end": null,
-      "venue": "Canadian Centre for Architecture",
-      "address": "1920 rue Baile, Montréal, QC H3H 2S6",
-      "url": "https://www.cca.qc.ca/en/events/106774/giovanna-borasi-in-conversation-at-rwth-aachen",
-      "description": "Talk",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
     "6e18003fbfd23b815bfccacaa356@montreal-visual-art": {
       "source": "cca",
       "source_id": "vacancy-in-situ-2027-01-08T18:00:00-05:00",
@@ -92,16 +79,16 @@
       "status": "CONFIRMED",
       "missing_runs": 0
     },
-    "528647b0ac4e2d89c21cec4f7acb@montreal-visual-art": {
+    "fe34e4571d5bb0990b7bc4f0c8eb@montreal-visual-art": {
       "source": "cca",
-      "source_id": "group-portrait-in-miton-parc-2026-12-13T13:00:00-05:00",
-      "title": "Group Portrait in Miton-Parc",
-      "start": "2026-12-13T13:00:00-05:00",
+      "source_id": "giovanna-borasi-in-conversation-at-rwth-aachen-2026-12-14T19:30:00-05:00",
+      "title": "Giovanna Borasi In Conversation at RWTH Aachen",
+      "start": "2026-12-14T19:30:00-05:00",
       "end": null,
       "venue": "Canadian Centre for Architecture",
       "address": "1920 rue Baile, Montréal, QC H3H 2S6",
-      "url": "https://www.cca.qc.ca/en/events/106749/group-portrait-in-miton-parc",
-      "description": "",
+      "url": "https://www.cca.qc.ca/en/events/106774/giovanna-borasi-in-conversation-at-rwth-aachen",
+      "description": "Talk",
       "status": "CONFIRMED",
       "missing_runs": 1
     }

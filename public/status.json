@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-14T10:00:04.250430-05:00",
-  "count": 8,
+  "generated": "2026-12-15T09:29:42.330400-05:00",
+  "count": 7,
   "cancelled": 0,
   "sources": {
     "reseau-art-actuel": 1,
-    "cca": 6
+    "cca": 5
   },
   "errors": {
     "uqam-design": "No current Centre de design events found"
