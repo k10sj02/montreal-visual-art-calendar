@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-16T03:51:37.543453-05:00",
-  "count": 6,
+  "generated": "2026-12-16T16:27:05.787965-05:00",
+  "count": 7,
   "cancelled": 0,
   "sources": {
-    "reseau-art-actuel": 1,
-    "cca": 5
+    "cca": 6
   },
   "errors": {
+    "reseau-art-actuel": "'NoneType' object is not iterable",
     "uqam-design": "No current Centre de design events found"
   }
 }
