@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-16T16:27:05.787965-05:00",
+  "generated": "2026-12-17T01:45:13.846993-05:00",
   "count": 7,
   "cancelled": 0,
   "sources": {
-    "cca": 6
+    "cca": 5
   },
   "errors": {
     "reseau-art-actuel": "'NoneType' object is not iterable",

@@ -1,19 +1,6 @@
 {
-  "updated": "2026-12-16T16:27:05.787965-05:00",
+  "updated": "2026-12-17T01:45:13.846993-05:00",
   "events": {
-    "427516f0d93e12d9d7517ea40ef1@montreal-visual-art": {
-      "source": "cca",
-      "source_id": "how-does-solidarity-take-shapebr-suha-hasan-and-gabriela-aquije-in-conversation-2026-12-16T11:00:00-05:00",
-      "title": "How Does Solidarity Take Shape? Suha Hasan and Gabriela Aquije in Conversation",
-      "start": "2026-12-16T11:00:00-05:00",
-      "end": null,
-      "venue": "Canadian Centre for Architecture",
-      "address": "1920 rue Baile, Montréal, QC H3H 2S6",
-      "url": "https://www.cca.qc.ca/en/events/106604/how-does-solidarity-take-shapebr-suha-hasan-and-gabriela-aquije-in-conversation",
-      "description": "Talk",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
     "a9827abadcff46e99dc1e584bbe6@montreal-visual-art": {
       "source": "cca",
       "source_id": "inflatables-101-with-studio-rat-2026-12-19T14:00:00-05:00",
@@ -78,6 +65,19 @@
       "description": "",
       "status": "CONFIRMED",
       "missing_runs": 0
+    },
+    "427516f0d93e12d9d7517ea40ef1@montreal-visual-art": {
+      "source": "cca",
+      "source_id": "how-does-solidarity-take-shapebr-suha-hasan-and-gabriela-aquije-in-conversation-2026-12-16T11:00:00-05:00",
+      "title": "How Does Solidarity Take Shape? Suha Hasan and Gabriela Aquije in Conversation",
+      "start": "2026-12-16T11:00:00-05:00",
+      "end": null,
+      "venue": "Canadian Centre for Architecture",
+      "address": "1920 rue Baile, Montréal, QC H3H 2S6",
+      "url": "https://www.cca.qc.ca/en/events/106604/how-does-solidarity-take-shapebr-suha-hasan-and-gabriela-aquije-in-conversation",
+      "description": "Talk",
+      "status": "CONFIRMED",
+      "missing_runs": 1
     },
     "3fc137f9480d3c79d5dcc911bc26@montreal-visual-art": {
       "source": "reseau-art-actuel",
