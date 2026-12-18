@@ -9,7 +9,7 @@ X-WR-TIMEZONE:America/Toronto
 BEGIN:VEVENT
 SUMMARY:Inflatables 101 with Studio Rat
 DTSTART;TZID=America/Toronto:20261219T140000
-DTSTAMP:20261218T132922Z
+DTSTAMP:20261218T223130Z
 UID:a9827abadcff46e99dc1e584bbe6@montreal-visual-art
 CATEGORIES:Visual Art\,Vernissage\,Gallery
 DESCRIPTION:Workshop\nOriginal listing: https://www.cca.qc.ca/en/events/10
@@ -23,7 +23,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Architecture Playtime
 DTSTART;TZID=America/Toronto:20270103T110000
-DTSTAMP:20261218T132922Z
+DTSTAMP:20261218T223130Z
 UID:2e08d3f2676acebe551491f87d49@montreal-visual-art
 CATEGORIES:Visual Art\,Vernissage\,Gallery
 DESCRIPTION:Young Public\nOriginal listing: https://www.cca.qc.ca/en/event
@@ -37,7 +37,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Exhibition tours on the first Sunday of the month
 DTSTART;TZID=America/Toronto:20270103T130000
-DTSTAMP:20261218T132922Z
+DTSTAMP:20261218T223130Z
 UID:0fa9f3987311d201fd1caa125d0c@montreal-visual-art
 CATEGORIES:Visual Art\,Vernissage\,Gallery
 DESCRIPTION:Guided tour\nOriginal listing: https://www.cca.qc.ca/en/events
@@ -52,7 +52,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Vacancy In Situ
 DTSTART;TZID=America/Toronto:20270108T180000
-DTSTAMP:20261218T132922Z
+DTSTAMP:20261218T223130Z
 UID:6e18003fbfd23b815bfccacaa356@montreal-visual-art
 CATEGORIES:Visual Art\,Vernissage\,Gallery
 DESCRIPTION:Talk\nOriginal listing: https://www.cca.qc.ca/en/events/106767
@@ -66,7 +66,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:CCA Research Network: The Place of Research@Tokyo
 DTSTART;TZID=America/Toronto:20270112T160000
-DTSTAMP:20261218T132922Z
+DTSTAMP:20261218T223130Z
 UID:3d1f97b8a598417306662ec4da7b@montreal-visual-art
 CATEGORIES:Visual Art\,Vernissage\,Gallery
 DESCRIPTION:Original listing: https://www.cca.qc.ca/en/events/106835/cca-r
@@ -81,7 +81,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:CCA Research Network: The Place of Research@Tokyo
 DTSTART;TZID=America/Toronto:20270112T173000
-DTSTAMP:20261218T132922Z
+DTSTAMP:20261218T223130Z
 UID:a26d157a017818d506af78e1a45a@montreal-visual-art
 CATEGORIES:Visual Art\,Vernissage\,Gallery
 DESCRIPTION:Original listing: https://www.cca.qc.ca/en/events/106835/cca-r
@@ -96,7 +96,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Visite: Topographie du chaos de Michel Martineau
 DTSTART;TZID=America/Toronto:20270116T133000
-DTSTAMP:20261218T132922Z
+DTSTAMP:20261218T223130Z
 UID:3fc137f9480d3c79d5dcc911bc26@montreal-visual-art
 CATEGORIES:Visual Art\,Vernissage\,Gallery
 DESCRIPTION:Vernissage le mercredi 2 décembre à 17h30\nOriginal listing:
