@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T00:59:57.950436-05:00",
+  "updated": "2026-12-18T08:29:22.149247-05:00",
   "events": {
     "a9827abadcff46e99dc1e584bbe6@montreal-visual-art": {
       "source": "cca",
@@ -76,8 +76,8 @@
       "address": "1920 rue Baile, Montréal, QC H3H 2S6",
       "url": "https://www.cca.qc.ca/en/events/106835/cca-research-network-the-place-of-researchtokyo",
       "description": "",
-      "status": "CONFIRMED",
-      "missing_runs": 1
+      "status": "CANCELLED",
+      "missing_runs": 2
     },
     "3fc137f9480d3c79d5dcc911bc26@montreal-visual-art": {
       "source": "reseau-art-actuel",
