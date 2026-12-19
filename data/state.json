@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T00:49:22.765123-05:00",
+  "updated": "2026-12-19T07:51:18.417024-05:00",
   "events": {
     "a9827abadcff46e99dc1e584bbe6@montreal-visual-art": {
       "source": "cca",
@@ -77,7 +77,7 @@
       "url": "https://www.cca.qc.ca/en/events/106835/cca-research-network-the-place-of-researchtokyo",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 4
+      "missing_runs": 5
     },
     "3fc137f9480d3c79d5dcc911bc26@montreal-visual-art": {
       "source": "reseau-art-actuel",
