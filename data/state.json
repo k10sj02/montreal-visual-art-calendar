@@ -1,19 +1,6 @@
 {
-  "updated": "2026-12-19T16:46:56.907800-05:00",
+  "updated": "2026-12-20T00:45:54.646129-05:00",
   "events": {
-    "a9827abadcff46e99dc1e584bbe6@montreal-visual-art": {
-      "source": "cca",
-      "source_id": "inflatables-101-with-studio-rat-2026-12-19T14:00:00-05:00",
-      "title": "Inflatables 101 with Studio Rat",
-      "start": "2026-12-19T14:00:00-05:00",
-      "end": null,
-      "venue": "Canadian Centre for Architecture",
-      "address": "1920 rue Baile, Montréal, QC H3H 2S6",
-      "url": "https://www.cca.qc.ca/en/events/106691/inflatables-101-with-studio-rat",
-      "description": "Workshop",
-      "status": "CONFIRMED",
-      "missing_runs": 0
-    },
     "2e08d3f2676acebe551491f87d49@montreal-visual-art": {
       "source": "cca",
       "source_id": "architecture-playtime-2027-01-03T11:00:00-05:00",
@@ -66,6 +53,19 @@
       "status": "CONFIRMED",
       "missing_runs": 0
     },
+    "a9827abadcff46e99dc1e584bbe6@montreal-visual-art": {
+      "source": "cca",
+      "source_id": "inflatables-101-with-studio-rat-2026-12-19T14:00:00-05:00",
+      "title": "Inflatables 101 with Studio Rat",
+      "start": "2026-12-19T14:00:00-05:00",
+      "end": null,
+      "venue": "Canadian Centre for Architecture",
+      "address": "1920 rue Baile, Montréal, QC H3H 2S6",
+      "url": "https://www.cca.qc.ca/en/events/106691/inflatables-101-with-studio-rat",
+      "description": "Workshop",
+      "status": "CONFIRMED",
+      "missing_runs": 1
+    },
     "3d1f97b8a598417306662ec4da7b@montreal-visual-art": {
       "source": "cca",
       "source_id": "cca-research-network-the-place-of-researchtokyo-2027-01-12T16:00:00-05:00",
@@ -77,7 +77,7 @@
       "url": "https://www.cca.qc.ca/en/events/106835/cca-research-network-the-place-of-researchtokyo",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 7
+      "missing_runs": 8
     },
     "3fc137f9480d3c79d5dcc911bc26@montreal-visual-art": {
       "source": "reseau-art-actuel",
