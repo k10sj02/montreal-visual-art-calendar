@@ -1,6 +1,45 @@
 {
-  "updated": "2026-12-21T01:36:19.638241-05:00",
+  "updated": "2026-12-21T11:25:37.922540-05:00",
   "events": {
+    "19503ff252c3982667273dde2d04@montreal-visual-art": {
+      "source": "reseau-art-actuel",
+      "source_id": "14903-2027-01-16T15:00:00-05:00",
+      "title": "Vernissage: Béchard Hudon. Monologue de la forêt",
+      "start": "2027-01-16T15:00:00-05:00",
+      "end": null,
+      "venue": "VOX, centre de l’image contemporaine",
+      "address": "401 - 2, rue Sainte-Catherine Est, Montréal, H2X 1K4",
+      "url": "https://reseauartactuel.org/evenement/bechard-hudon-monologue-de-la-foret/",
+      "description": "Artiste: Béchard Hudon Commissaire: Marie-Hélène Leblanc",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "b8d6b387b94a6a1bf411e4e5628d@montreal-visual-art": {
+      "source": "reseau-art-actuel",
+      "source_id": "14900-2027-01-16T15:00:00-05:00",
+      "title": "Vernissage: Deepfakes. Prompts du vivant",
+      "start": "2027-01-16T15:00:00-05:00",
+      "end": null,
+      "venue": "VOX, centre de l’image contemporaine",
+      "address": "401 - 2, rue Sainte-Catherine Est, Montréal, H2X 1K4",
+      "url": "https://reseauartactuel.org/evenement/deepfakes-prompts-du-vivant/",
+      "description": "Artistes: Sofia Crespo, Weronika Gęsicka, Sanaz Mazinani, Agnieszka Polska, Sabrina Ratté, Wang & Söderström Commissaire: Bénédicte Ramade",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
+    "3fc137f9480d3c79d5dcc911bc26@montreal-visual-art": {
+      "source": "reseau-art-actuel",
+      "source_id": "14424-2027-01-16T13:30:00-05:00",
+      "title": "Visite: Topographie du chaos de Michel Martineau",
+      "start": "2027-01-16T13:30:00-05:00",
+      "end": null,
+      "venue": "Maison de la culture de Parc-Extension",
+      "address": "421, rue St-Roch, Montréal, H3N 1K2",
+      "url": "https://reseauartactuel.org/evenement/topographie-du-chaos-de-michel-martineau/",
+      "description": "Vernissage le mercredi 2 décembre à 17h30",
+      "status": "CONFIRMED",
+      "missing_runs": 0
+    },
     "2e08d3f2676acebe551491f87d49@montreal-visual-art": {
       "source": "cca",
       "source_id": "architecture-playtime-2027-01-03T11:00:00-05:00",
@@ -64,20 +103,7 @@
       "url": "https://www.cca.qc.ca/en/events/106835/cca-research-network-the-place-of-researchtokyo",
       "description": "",
       "status": "CANCELLED",
-      "missing_runs": 11
-    },
-    "3fc137f9480d3c79d5dcc911bc26@montreal-visual-art": {
-      "source": "reseau-art-actuel",
-      "source_id": "14424-2027-01-16T13:30:00-05:00",
-      "title": "Visite: Topographie du chaos de Michel Martineau",
-      "start": "2027-01-16T13:30:00-05:00",
-      "end": null,
-      "venue": "Maison de la culture de Parc-Extension",
-      "address": "421, rue St-Roch, Montréal, H3N 1K2",
-      "url": "https://reseauartactuel.org/evenement/topographie-du-chaos-de-michel-martineau/",
-      "description": "Vernissage le mercredi 2 décembre à 17h30",
-      "status": "CONFIRMED",
-      "missing_runs": 0
+      "missing_runs": 12
     }
   }
 }
